@@ -1,0 +1,24 @@
+[
+  {
+    "id": 50,
+    "name": "Movicel Direct",
+    "country": "AO",
+    "operator": "Movicel",
+    "protocol": "TLSV1.3",
+    "host": "exemplo.com",
+    "port": 443,
+    "tls": true,
+    "status": "online"
+  },
+  {
+    "id": 51,
+    "name": "Unitel Angola 01",
+    "country": "AO",
+    "operator": "Unitel",
+    "protocol": "TLSV1.3",
+    "host": "exemplo.com",
+    "port": 443,
+    "tls": true,
+    "status": "online"
+  }
+]
